@@ -1,0 +1,16 @@
+{
+  "name": "persona-feedback-simulator",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Express backend + static frontend for Persona Feedback Simulator.",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^4.21.2",
+    "openai": "^5.0.0"
+  }
+}
